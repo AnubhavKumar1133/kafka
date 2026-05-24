@@ -1,0 +1,3 @@
+#node_modules in both order-service and dispatch-service
+order-service/node_modules
+dispatch-service/node_modules
